@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")/.."
+if [[ -x "$PWD/.local/bin/node" ]]; then
+  export PATH="$PWD/.local/bin:$PATH"
+fi
+if [[ "$(node -p 'process.versions.node.split(".")[0]')" != 22 ]]; then
+  echo "Select Node 22 with nvm use before continuing." >&2
+  exit 1
+fi
+exec npm "$@"

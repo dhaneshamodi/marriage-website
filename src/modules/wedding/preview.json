@@ -1,0 +1,39 @@
+{
+  "title": "Two Souls, One Journey",
+  "groom": "Manan",
+  "bride": "Dhanesha",
+  "timezone": "Asia/Kolkata",
+  "ceremonies": [
+    {
+      "id": "haldi",
+      "name": "Haldi",
+      "date": "2027-02-19",
+      "order": 1
+    },
+    {
+      "id": "grah-shanti",
+      "name": "Grah Shanti",
+      "date": "2027-02-21",
+      "order": 1
+    },
+    {
+      "id": "ganesh-sthapana",
+      "name": "Ganesh Sthapana",
+      "date": "2027-02-21",
+      "order": 2
+    },
+    {
+      "id": "pithi",
+      "name": "Pithi",
+      "date": "2027-02-21",
+      "order": 3
+    },
+    {
+      "id": "wedding",
+      "name": "Wedding",
+      "date": "2027-02-22",
+      "order": 1,
+      "venue": "Grand Qaraar Banquet"
+    }
+  ]
+}

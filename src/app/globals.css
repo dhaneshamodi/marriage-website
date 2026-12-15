@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+body {
+  background: #fff9f3;
+  color: #542d38;
+  font-family: Georgia, "Times New Roman", serif;
+}
+.hero {
+  min-height: 85svh;
+  padding-block: 4rem;
+  background: radial-gradient(ellipse, #fff9f3 18%, #f3d9d9 85%);
+  outline: 3px double #bb827b;
+  outline-offset: -14px;
+}
+h1 {
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 1.05;
+  letter-spacing: -.045em;
+}
+i, svg { color: #994e5b; }
+.label {
+  font: 600 .7rem/1.8 Arial, sans-serif;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
